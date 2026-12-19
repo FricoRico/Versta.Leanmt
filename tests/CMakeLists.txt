@@ -13,6 +13,8 @@ endif()
 
 set(LEANMT_TEST_COMPILE_OPTIONS -Wall -Wextra)
 
+find_package(Threads REQUIRED)
+
 function(leanmt_add_test NAME SOURCE)
   add_executable(${NAME} ${SOURCE})
   target_link_libraries(${NAME} PRIVATE leanmt)
@@ -27,3 +29,5 @@ leanmt_add_test(vocabulary_test vocabulary_test.cc)
 leanmt_add_test(text_processor_test text_processor_test.cc)
 leanmt_add_test(model_test model_test.cc)
 leanmt_add_test(frontend_test frontend_test.cc)
+leanmt_add_test(arena_scope_test arena_scope_test.cc)
+target_link_libraries(arena_scope_test PRIVATE Threads::Threads)
