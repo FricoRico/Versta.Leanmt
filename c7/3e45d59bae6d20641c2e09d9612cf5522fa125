@@ -1,0 +1,16 @@
+{
+  "tool": "leanmt-bench",
+  "arch": "aarch64",
+  "threads": 2,
+  "batch": 1,
+  "model": "ende.student.tiny11 v2 (pinned sha256)",
+  "model_load_ms": 34.2878,
+  "rss_start_kib": 3444,
+  "rss_after_load_kib": 101144,
+  "results": [
+    {"words": 8, "batch": 1, "iterations": 30, "min_ms": 2.06225, "median_ms": 2.08403, "p95_ms": 2.11314, "max_ms": 2.11797, "rss_peak_kib": 45384},
+    {"words": 24, "batch": 1, "iterations": 30, "min_ms": 4.72638, "median_ms": 4.78428, "p95_ms": 4.82961, "max_ms": 4.83194, "rss_peak_kib": 50900},
+    {"words": 60, "batch": 1, "iterations": 30, "min_ms": 13.3005, "median_ms": 13.3611, "p95_ms": 13.4545, "max_ms": 13.4721, "rss_peak_kib": 59444},
+    {"words": 120, "batch": 1, "iterations": 30, "min_ms": 116.501, "median_ms": 117.012, "p95_ms": 117.661, "max_ms": 117.958, "rss_peak_kib": 101144}
+  ]
+}
