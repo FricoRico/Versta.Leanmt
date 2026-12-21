@@ -4,13 +4,13 @@
   "threads": 2,
   "batch": 1,
   "model": "ende.student.tiny11 v2 (pinned sha256)",
-  "model_load_ms": 38.7804,
-  "rss_start_kib": 3432,
-  "rss_after_load_kib": 101220,
+  "model_load_ms": 38.5541,
+  "rss_start_kib": 3444,
+  "rss_after_load_kib": 101172,
   "results": [
-    {"words": 8, "batch": 1, "iterations": 30, "min_ms": 2.16698, "median_ms": 2.20107, "p95_ms": 2.21811, "max_ms": 2.22521, "rss_peak_kib": 45372},
-    {"words": 24, "batch": 1, "iterations": 30, "min_ms": 5.11037, "median_ms": 5.20194, "p95_ms": 5.27796, "max_ms": 5.29059, "rss_peak_kib": 50888},
-    {"words": 60, "batch": 1, "iterations": 30, "min_ms": 14.0064, "median_ms": 14.1678, "p95_ms": 14.305, "max_ms": 14.3052, "rss_peak_kib": 59432},
-    {"words": 120, "batch": 1, "iterations": 30, "min_ms": 121.494, "median_ms": 122.096, "p95_ms": 124.335, "max_ms": 124.351, "rss_peak_kib": 101220}
+    {"words": 8, "batch": 1, "iterations": 30, "min_ms": 2.19911, "median_ms": 2.2242, "p95_ms": 2.29724, "max_ms": 2.30536, "rss_peak_kib": 45380},
+    {"words": 24, "batch": 1, "iterations": 30, "min_ms": 5.04778, "median_ms": 5.09367, "p95_ms": 5.15001, "max_ms": 5.16417, "rss_peak_kib": 50896},
+    {"words": 60, "batch": 1, "iterations": 30, "min_ms": 13.9481, "median_ms": 14.0871, "p95_ms": 14.2355, "max_ms": 14.307, "rss_peak_kib": 59440},
+    {"words": 120, "batch": 1, "iterations": 30, "min_ms": 123.688, "median_ms": 125.078, "p95_ms": 128.455, "max_ms": 129.03, "rss_peak_kib": 101172}
   ]
 }
